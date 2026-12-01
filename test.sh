@@ -9,4 +9,7 @@ check 'hello' 'hello'
 check 'Hello World' 'hello-world'
 check 'Hello,  World!' 'hello-world'
 check '--Hello--' 'hello'
+check 'a
+b' 'a-b'
+check '!!!' ''
 echo ok
