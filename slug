@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
 # slug: turn text into a URL slug.
 set -euo pipefail
+[ $# -gt 0 ] || { echo 'usage: slug <text>' >&2; exit 1; }
 printf '%s\n' "$*" | tr '[:upper:]' '[:lower:]' | tr -c 'a-z0-9\n' '-'
