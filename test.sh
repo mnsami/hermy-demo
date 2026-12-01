@@ -7,4 +7,8 @@ check() {
 }
 check 'hello' 'hello'
 check 'Hello World' 'hello-world'
+rc=0; out=$(./slug 2>/dev/null) || rc=$?
+err=$(./slug 2>&1 >/dev/null) || true
+[ "$rc" = 1 ] && [ -z "$out" ] && [ "$err" = 'usage: slug <text>' ] \
+  || { echo "FAIL: slug with no args: rc=$rc out='$out' err='$err'"; exit 1; }
 echo ok
