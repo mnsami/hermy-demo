@@ -1,0 +1,11 @@
+version: 2
+tracker: github
+repo: mnsami/hermy-demo
+worktree: git
+default_branch: main
+branch: "{type}/{issue}-{slug}"
+commit: "{type}: {summary}"
+verify: "bash test.sh"
+tiers:
+  claude: {low: haiku, medium: sonnet, high: opus}
+review_rounds: 3
