@@ -7,4 +7,6 @@ check() {
 }
 check 'hello' 'hello'
 check 'Hello World' 'hello-world'
+check 'Hello,  World!' 'hello-world'
+check '--Hello--' 'hello'
 echo ok
